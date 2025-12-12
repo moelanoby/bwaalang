@@ -1,0 +1,13 @@
+[package]
+name = "bwaa_vm"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bwaa_core = { path = "../bwaa_core" }
+num-bigint = "0.4.6"
+num-traits = "0.2.19"
+cranelift = "0.113"
+cranelift-jit = "0.113"
+cranelift-module = "0.113"
+cranelift-native = "0.113"

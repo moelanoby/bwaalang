@@ -1,0 +1,11 @@
+[package]
+name = "bwaa_compiler"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bwaa_core = { path = "../bwaa_core" }
+bwaa_parser = { path = "../bwaa_parser" }
+bwaa_vm = { path = "../bwaa_vm" }
+num-bigint = "0.4"
+num-traits = "0.2.19"

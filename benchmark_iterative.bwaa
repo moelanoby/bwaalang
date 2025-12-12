@@ -1,0 +1,30 @@
+[START
+max_alloc:40MB
+imports:std
+]
+
+
+func fib_iter(n) {
+    n < 2:
+        return n
+    
+    a = 0
+    b = 1
+    i = 2
+    while i < n + 1 {
+        temp = a + b
+        a = b
+        b = temp
+        i = i + 1
+    }
+    return b
+}
+
+func main() {
+    start = 9000
+    print("Calculating fib(9000) iteratively...")
+    res = fib_iter(start)
+    print(res)
+}
+
+main()

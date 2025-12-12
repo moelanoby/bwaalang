@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "bwaa_core",
+    "bwaa_parser",
+    "bwaa_compiler",
+    "bwaa_vm",
+    "bwaa_cli",
+]
+resolver = "2"

@@ -1,0 +1,7 @@
+[START test_logical]
+var a = true and false;
+print a
+var b = true or false;
+print b
+var c = 5 > 3 and 2 < 4;
+print c

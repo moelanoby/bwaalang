@@ -1,0 +1,10 @@
+[package]
+name = "bwaa_cli"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bwaa_core = { path = "../bwaa_core" }
+bwaa_parser = { path = "../bwaa_parser" }
+bwaa_compiler = { path = "../bwaa_compiler" }
+bwaa_vm = { path = "../bwaa_vm" }

@@ -1,0 +1,5 @@
+target/
+benchmark_c
+benchmark_collatz
+benchmark_heavy
+benchmark_primes

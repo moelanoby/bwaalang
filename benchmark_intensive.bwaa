@@ -1,0 +1,15 @@
+[START benchmark_intensive]
+var n = 1000;
+var sum = 0;
+var i = 0;
+
+while (i < n) {
+    var j = 0;
+    while (j < 100) {
+        sum = sum + 1;
+        j = j + 1;
+    }
+    i = i + 1;
+}
+
+print sum;

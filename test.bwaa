@@ -1,0 +1,22 @@
+[START
+max_alloc:40MB
+imports:std
+]
+
+func main() {
+    print("Starting Bwaa...")
+    x = 5
+    
+    x < 10:
+        print("X is small")
+        x = x + 1
+        
+    while x < 8 {
+        print(x)
+        x = x + 1
+    }
+    
+    print("Done")
+}
+
+main()

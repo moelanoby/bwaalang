@@ -1,0 +1,18 @@
+[START prime_benchmark]
+var count = 0;
+var n = 2;
+
+while (n < 10000) {
+    var is_prime = 1;
+    var d = 2;
+    while (d * d <= n) {
+        n % d == 0:
+            is_prime = 0
+        d = d + 1
+    }
+    is_prime == 1:
+        count = count + 1
+    n = n + 1
+}
+
+print count

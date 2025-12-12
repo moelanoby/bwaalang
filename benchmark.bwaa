@@ -1,0 +1,19 @@
+[START
+max_alloc:40MB
+imports:std
+]
+
+func fib(n) {
+    n < 2:
+        return n
+    return fib(n - 1) + fib(n - 2)
+}
+
+func main() {
+    start = 90
+    print("Calculating fib(90)...")
+    res = fib(start)
+    print(res)
+}
+
+main()
